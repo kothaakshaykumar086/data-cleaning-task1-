@@ -25,3 +25,11 @@ Loaded dataset using pandas.
 
 ### 4. Exported Clean Data
 Final cleaned dataset saved as `cleaned_marketing_campaign.csv`
+
+### 5 screenshots
+
+##before cleaning
+![BEFORE CLEANING](screenshots/before.png)
+
+##after cleaning
+![AFTER CLEANING](screenshots/after.png)
